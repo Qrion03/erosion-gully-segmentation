@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+GullyFusionUNet-NoBoundaryLoss,argmax,N/A,0,703,0.9493,0.6469,0.7963,0.6926,0.9891,0.9583,0.9484,0.3047,0.6342,0.2592,0.6038,0.3885

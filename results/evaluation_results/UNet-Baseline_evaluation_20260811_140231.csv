@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+UNet-Baseline,argmax,N/A,0,703,0.9488,0.6304,0.7348,0.6652,0.9855,0.9615,0.9481,0.2753,0.508,0.2174,0.5827,0.3329

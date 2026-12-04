@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+SegNet-Baseline,primary,argmax,N/A,0.5,False,0,False,703,0.9522,0.6447,0.7543,0.6822,0.9866,0.9639,0.9514,0.3029,0.5448,0.2417,0.5966,0.3665

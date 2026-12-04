@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+UNet-DEM,primary,argmax,N/A,0.5,False,0,False,703,0.9342,0.5909,0.6967,0.62,0.9834,0.9482,0.9333,0.1984,0.4451,0.1591,0.5462,0.2453

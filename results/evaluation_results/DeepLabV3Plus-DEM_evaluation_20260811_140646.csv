@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+DeepLabV3Plus-DEM,argmax,N/A,0,703,0.9448,0.6222,0.7388,0.6583,0.9858,0.957,0.944,0.2586,0.5206,0.2088,0.5764,0.3201

@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+SegNet-DEM,argmax,N/A,0,703,0.9706,0.5034,0.5002,0.4943,0.972,0.9985,0.9706,0.0348,0.0019,0.0018,0.4862,0.0007

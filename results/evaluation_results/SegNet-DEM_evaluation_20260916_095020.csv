@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+SegNet-DEM,primary,argmax,N/A,0.5,False,0,False,703,0.9506,0.5016,0.5013,0.5013,0.9721,0.9773,0.9506,0.0311,0.0253,0.0142,0.4824,0.0028

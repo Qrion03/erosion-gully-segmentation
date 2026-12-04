@@ -1,0 +1,16 @@
+﻿model_name,input_channels,num_samples,protocol_role,mIoU,macro_f1,iou_gully,prec_gully,rec_gully,oa,kappa,source_csv,old_20260811_miou
+SegNet-Baseline,4,703,primary,0.5966,0.6822,0.2417,0.3029,0.5448,0.9522,0.3665,SegNet-Baseline_evaluation_20260916_094945.csv,0.597
+UNet-Baseline,4,703,primary,0.5824,0.6649,0.2169,0.2745,0.5082,0.9487,0.3322,UNet-Baseline_evaluation_20260916_095048.csv,0.5827
+DeepLabV3Plus-Baseline,4,703,primary,0.5864,0.6701,0.2246,0.2808,0.529,0.9489,0.3428,DeepLabV3Plus-Baseline_evaluation_20260916_094218.csv,0.5872
+SegNet-DEM,8,703,primary,0.4824,0.5013,0.0142,0.0311,0.0253,0.9506,0.0028,SegNet-DEM_evaluation_20260916_095020.csv,0.4862
+UNet-DEM,8,703,primary,0.5462,0.62,0.1591,0.1984,0.4451,0.9342,0.2453,UNet-DEM_evaluation_20260916_095124.csv,0.547
+DeepLabV3Plus-DEM,8,703,primary,0.5757,0.6575,0.2078,0.2568,0.5216,0.9444,0.3186,DeepLabV3Plus-DEM_evaluation_20260916_094338.csv,0.5764
+GullyFusionUNet,8,703,primary,0.6127,0.6991,0.2643,0.3636,0.4918,0.9617,0.3987,GullyFusionUNet_evaluation_20260916_094451.csv,0.6135
+GullyFusionUNet-NoGate,8,703,primary,0.6051,0.6887,0.2469,0.3712,0.4244,0.9638,0.3775,GullyFusionUNet-NoGate_evaluation_20260916_094832.csv,0.6054
+GullyFusionUNet-NoCBAM,8,703,primary,0.5859,0.6666,0.2168,0.2995,0.4398,0.9555,0.3341,GullyFusionUNet-NoCBAM_evaluation_20260916_094753.csv,0.5868
+GullyFusionUNet-NoMSF,8,703,primary,0.5749,0.6575,0.2087,0.2522,0.5475,0.9419,0.3192,GullyFusionUNet-NoMSF_evaluation_20260916_094918.csv,0.5751
+GullyFusionUNet-NoBoundaryLoss,8,703,primary,0.5668,0.6422,0.1835,0.2546,0.3964,0.9506,0.2857,GullyFusionUNet-NoBoundaryLoss_evaluation_20260916_094604.csv,0.6038
+GullyFusionUNet-NoBoundaryRefine,8,703,primary,0.5519,0.6342,0.1832,0.2057,0.6265,0.9219,0.2794,GullyFusionUNet-NoBoundaryRefine_evaluation_20260916_094707.csv,0.5916
+GullyFusionUNet-ResolutionAware,8,703,primary,0.5837,0.6714,0.2314,0.2603,0.6755,0.9372,0.3495,GullyFusionUNet-ResolutionAware_evaluation_20260916_090748.csv,
+GullyFusionUNet-ResolutionAware-NoHighRes,8,703,primary,0.5763,0.6604,0.2139,0.2521,0.5856,0.9398,0.326,GullyFusionUNet-ResolutionAware-NoHighRes_evaluation_20260916_090853.csv,
+GullyFusionUNet-ResolutionAware-AllScale,8,703,primary,0.5619,0.6438,0.1929,0.2241,0.5807,0.932,0.2949,GullyFusionUNet-ResolutionAware-AllScale_evaluation_20260916_091000.csv,

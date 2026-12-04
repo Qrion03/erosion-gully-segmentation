@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Heavy raster / model artefacts are distributed via Releases, not git
+*.tif
+*.tiff
+*.ovr
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Local dataset unpacked next to the data folder
+with_dem/
+without_dem/

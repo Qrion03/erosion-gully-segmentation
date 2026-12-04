@@ -1,0 +1,8 @@
+{
+  "definition": "median twice-distance-to-boundary along component skeleton",
+  "source_split": "training reference masks only",
+  "min_component_area_pixels": 10,
+  "p33_width_pixels": 4.47213595499958,
+  "p66_width_pixels": 8.246211251235321,
+  "training_components": 2729
+}

@@ -1,0 +1,37 @@
+{
+  "result_dir": "F:\\\u79d1\u7814\u6570\u636e\\\u672c\u673a\u8fc1\u79fb_20261117\\qingshigou\\unet_segmentation\\uncertainty\\uncertainty\\uncertainty_results\\GullyFusionUNet_test",
+  "samples_discovered": 703,
+  "samples_processed": 703,
+  "samples_skipped": [],
+  "prediction_source": [
+    "pred_binary_raw"
+  ],
+  "prediction_threshold": 0.5,
+  "prediction_postprocessing": "none",
+  "u_drop_definition": "population variance across T=20 stochastic probability maps",
+  "u_bern_definition": "mean p_t(x)*(1-p_t(x)) across T=20 stochastic passes",
+  "boundary_definition": "3x3 binary dilation minus 3x3 binary erosion",
+  "spatial_regions": {
+    "gully_interior": "3x3-eroded reference mask",
+    "gully_boundary": "3x3-dilated reference mask minus eroded reference mask",
+    "background": "outside the 3x3-dilated reference mask"
+  },
+  "width_thresholds": {
+    "definition": "median twice-distance-to-boundary along component skeleton",
+    "source_split": "training reference masks only",
+    "min_component_area_pixels": 10,
+    "p33_width_pixels": 4.47213595499958,
+    "p66_width_pixels": 8.246211251235321,
+    "training_components": 2729
+  },
+  "component_min_area_pixels": 10,
+  "component_iou": "raw stochastic-mean prediction in component bbox + 16 px; other reference components ignored",
+  "slope_classes_degrees": [
+    "<2 degrees",
+    "2-<5 degrees",
+    "5-<8 degrees",
+    ">=8 degrees"
+  ],
+  "slope_source": "degrees derived after smoothing the co-registered DEM over approximately one intrinsic 12.5-m DEM cell, followed by finite differences using raster pixel spacing; this avoids treating 1-m resampling steps as terrain breaks",
+  "aggregation": "per-patch summaries followed by across-patch descriptive aggregation; component summaries aggregate individual reference components"
+}

@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+GullyFusionUNet-TverskyOnly,primary,argmax,N/A,0.5,False,0,False,703,0.9608,0.6757,0.7567,0.7077,0.9866,0.9729,0.9602,0.3649,0.5405,0.2785,0.6194,0.4162

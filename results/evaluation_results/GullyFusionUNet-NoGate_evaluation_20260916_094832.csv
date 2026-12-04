@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+GullyFusionUNet-NoGate,primary,argmax,N/A,0.5,False,0,False,703,0.9638,0.6773,0.7018,0.6887,0.9834,0.9793,0.9633,0.3712,0.4244,0.2469,0.6051,0.3775

@@ -1,0 +1,5 @@
+﻿model_name,high_res_refine,tversky,status,num_samples,protocol_role,mIoU,macro_f1,iou_gully,prec_gully,rec_gully,oa,kappa,source_csv
+GullyFusionUNet,False,False,complete,703,primary,0.6127,0.6991,0.2643,0.3636,0.4918,0.9617,0.3987,GullyFusionUNet_evaluation_20260916_094451.csv
+GullyFusionUNet-HROnly,True,False,complete,703,primary,0.5952,0.6807,0.2397,0.2992,0.5465,0.9515,0.3636,GullyFusionUNet-HROnly_evaluation_20260917_174846.csv
+GullyFusionUNet-TverskyOnly,False,True,complete,703,primary,0.6194,0.7077,0.2785,0.3649,0.5405,0.9608,0.4162,GullyFusionUNet-TverskyOnly_evaluation_20260917_175140.csv
+GullyFusionUNet-HRPrec,True,True,complete,703,primary,0.6593,0.7504,0.3468,0.5046,0.5258,0.9723,0.5007,GullyFusionUNet-HRPrec_evaluation_20260917_094642.csv

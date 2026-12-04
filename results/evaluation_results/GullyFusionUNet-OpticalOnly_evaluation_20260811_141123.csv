@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+GullyFusionUNet-OpticalOnly,argmax,N/A,0,703,0.9586,0.644,0.6768,0.6585,0.982,0.9753,0.9581,0.306,0.3784,0.2036,0.5809,0.3172

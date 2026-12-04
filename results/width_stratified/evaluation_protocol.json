@@ -1,0 +1,12 @@
+{
+  "models": {
+    "SegNet-Baseline": "F:\\\u79d1\u7814\u6570\u636e\\\u672c\u673a\u8fc1\u79fb_20261117\\qingshigou\\unet_segmentation\\output new\\SegNet-Baseline_final_20260624_001226\\SegNet-Baseline_best.pth",
+    "DeepLabV3Plus-Baseline": "F:\\\u79d1\u7814\u6570\u636e\\\u672c\u673a\u8fc1\u79fb_20261117\\qingshigou\\unet_segmentation\\output new\\DeepLabV3Plus-Baseline_final_20260624_013714\\DeepLabV3Plus-Baseline_best.pth",
+    "DeepLabV3Plus-DEM": "F:\\\u79d1\u7814\u6570\u636e\\\u672c\u673a\u8fc1\u79fb_20261117\\qingshigou\\unet_segmentation\\output new\\DeepLabV3Plus-DEM_final_20260624_021507\\DeepLabV3Plus-DEM_best.pth",
+    "GullyFusionUNet": "F:\\\u79d1\u7814\u6570\u636e\\\u672c\u673a\u8fc1\u79fb_20261117\\qingshigou\\unet_segmentation\\output new\\GullyFusionUNet_final_20260629_122429\\GullyFusionUNet_best.pth"
+  },
+  "prediction": "single deterministic forward pass; argmax class",
+  "postprocessing": "3x3 opening and closing; remove predicted components <30 pixels",
+  "object_evaluation": "component bounding box expanded by 16 pixels; other reference components ignored",
+  "reported_main_summary": "macro mean of component-level metrics within width class"
+}

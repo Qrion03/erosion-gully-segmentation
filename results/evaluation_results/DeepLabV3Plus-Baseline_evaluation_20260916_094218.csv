@@ -1,0 +1,2 @@
+﻿model_name,protocol_role,predict_mode,threshold,argmax_equivalent_threshold,use_postprocess,min_area,use_tta,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+DeepLabV3Plus-Baseline,primary,argmax,N/A,0.5,False,0,False,703,0.9489,0.6334,0.745,0.6701,0.9861,0.961,0.9481,0.2808,0.529,0.2246,0.5864,0.3428

@@ -1,0 +1,2 @@
+﻿model_name,predict_mode,threshold,min_area,num_samples,accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_iou,class_1_precision,class_1_recall,class_1_iou,mIoU,Kappa
+DeepLabV3Plus-Baseline,argmax,N/A,0,703,0.9494,0.6346,0.7445,0.6711,0.986,0.9616,0.9486,0.2831,0.5274,0.2258,0.5872,0.3446
